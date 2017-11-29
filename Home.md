@@ -7,5 +7,6 @@ RPG MAKER MV 自製插件 by chimaki
 插件禁止二次發佈。
 可免費使用在商業/一般作品
 使用插件請附上以下資訊
-> Maker製造機
-> http://www.chimakier.com
+
+_Maker製造機_
+_http://www.chimakier.com_
