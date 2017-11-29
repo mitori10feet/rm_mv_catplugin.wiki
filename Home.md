@@ -9,6 +9,6 @@ RPG MAKER MV 自製插件 by chimaki
 使用插件請附上以下資訊
 
 
-`_Maker製造機_`
+**Maker製造機**
 
-`_http://www.chimakier.com_`
+**http://www.chimakier.com**
